@@ -9,7 +9,7 @@
 
 - 🤔 Learning more about: **Flutter, Dart, Kotlin, and Kotlin Multiplatform (KMP).**
 
-- 📫 How to reach me: **https://www.bento.me/inoor**. Or just use my connections down below. 😄
+- 📫 How to reach me: **https://noor-walid.pages.dev/**. Or just use my connections down below. 😄
 
 - You can also reach out for me to ask me about my experiences. 😄
 
